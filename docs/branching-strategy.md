@@ -8,9 +8,9 @@ Use a simple feature-branch workflow so V1 stays readable and easy to review.
 
 ## Working Branch Format
 
-- `codex/init-project-foundation` for repository and setup work
-- `codex/<feature-name>` for product implementation slices
-- `codex/<fix-name>` for focused bug fixes
+- `feature/init-project-foundation` for repository and setup work
+- `feature/<feature-name>` for product implementation slices
+- `fix/<fix-name>` for focused bug fixes
 
 ## Execution Rules
 
@@ -23,9 +23,11 @@ Use a simple feature-branch workflow so V1 stays readable and easy to review.
 
 ## Planned Near-Term Branches
 
-- `codex/init-project-foundation`
-- `codex/dashboard-shell-refine`
-- `codex/dashboard-missions`
-- `codex/dashboard-schedule`
-- `codex/dashboard-updates`
-- `codex/dashboard-progress-xp`
+- `feature/init-project-foundation`
+- `feature/dashboard-shell-refine`
+- `feature/dashboard-missions`
+- `feature/dashboard-schedule`
+- `feature/dashboard-updates`
+- `feature/dashboard-progress-xp`
+- `fix/dashboard-responsive-overflow`
+- `fix/dashboard-data-shape-cleanup`
