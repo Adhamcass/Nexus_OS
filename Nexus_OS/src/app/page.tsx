@@ -1,10 +1,10 @@
-import { DashboardHero } from "@/components/dashboard/dashboard-hero";
+import { DashboardPage } from "@/components/dashboard/dashboard-page";
 import { DashboardShell } from "@/components/dashboard/dashboard-shell";
 
 export default function HomePage() {
   return (
     <DashboardShell>
-      <DashboardHero />
+      <DashboardPage />
     </DashboardShell>
   );
 }

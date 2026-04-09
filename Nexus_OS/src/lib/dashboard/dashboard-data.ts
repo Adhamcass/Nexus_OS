@@ -1,0 +1,112 @@
+export const whatMattersNow = {
+  eyebrow: "Action-first dashboard",
+  title: "Protect the renal review block before the rest of the day crowds in.",
+  description:
+    "This section leads with the highest-value work for today so the dashboard feels like a command center, not a passive report.",
+  now: "Renal review sprint from 08:30 to 10:00",
+  nowSupport:
+    "Use the quiet morning window for the hardest cognitive task before placements, admin, and inbox traffic start competing for attention.",
+  next: "Clinical placement prep at 10:30",
+  nextSupport:
+    "Keep 20 minutes clear after the sprint to reset, gather notes, and move into the next anchor without context-switching chaos.",
+};
+
+export const prioritySignals = [
+  {
+    label: "Focus Window",
+    value: "08:30 - 10:00",
+    note: "Protected deep work block",
+  },
+  {
+    label: "Main Priority",
+    value: "Renal review",
+    note: "Highest-yield task for today",
+  },
+  {
+    label: "Energy Mode",
+    value: "Steady",
+    note: "Best used on hard material first",
+  },
+];
+
+export const missionsSummary = {
+  completed: 1,
+  total: 4,
+  primaryLane: "Exam prep",
+  estimatedLoad: "3h 10m",
+  momentum: "One mission closed before 09:00",
+};
+
+export const todayMissions = [
+  {
+    id: "renal-review",
+    title: "Finish renal review question set",
+    description:
+      "Close the highest-yield study block first while energy is still high and before placement prep begins.",
+    category: "Study",
+    status: "In Focus",
+    priority: "Highest",
+    time: "08:30 - 10:00",
+    effort: "90 min focus block",
+    cta: "Resume mission",
+  },
+  {
+    id: "placement-prep",
+    title: "Prepare placement notes and ward essentials",
+    description:
+      "Condense key notes, confirm the placement checklist, and avoid a rushed context switch later in the morning.",
+    category: "Placement",
+    status: "Queued",
+    priority: "High",
+    time: "10:10 - 10:30",
+    effort: "20 min setup",
+    cta: "Open checklist",
+  },
+  {
+    id: "admin-email",
+    title: "Reply to the course admin deadline email",
+    description:
+      "Handle the one admin reply that could become a blocker if it gets pushed too far into the day.",
+    category: "Admin",
+    status: "Blocked",
+    priority: "Medium",
+    time: "12:30 - 12:45",
+    effort: "15 min response",
+    cta: "Review blocker",
+  },
+] as const;
+
+export const dashboardSections = [
+  {
+    title: "Missions",
+    eyebrow: "Execution Queue",
+    description: "A focused list of the tasks that deserve action today.",
+    placeholderTitle: "Mission placeholders are ready for prioritised tasks.",
+    placeholderDescription:
+      "This slot will hold the short list of today’s missions with priority, timing, and status so execution stays visible.",
+  },
+  {
+    title: "Schedule",
+    eyebrow: "Time Horizon",
+    description: "Upcoming anchors and protected time blocks for the day.",
+    placeholderTitle: "Schedule placeholders are ready for calendar visibility.",
+    placeholderDescription:
+      "This slot will turn into the schedule snapshot that shows what is next, what is fixed, and what time remains flexible.",
+  },
+  {
+    title: "Important Updates",
+    eyebrow: "Signal Feed",
+    description: "High-signal messages that need attention without opening a full inbox.",
+    placeholderTitle: "Update placeholders are ready for important message summaries.",
+    placeholderDescription:
+      "This slot will become the compact inbox view for urgent academic, admin, or personal updates that need a response.",
+  },
+  {
+    title: "XP / Progress",
+    eyebrow: "Momentum",
+    description: "Progress cues that reinforce consistency without becoming a full tracker.",
+    placeholderTitle: "XP placeholders are ready for momentum and streak feedback.",
+    placeholderDescription:
+      "This slot will show level progress, streaks, and weekly gain so the dashboard keeps motivation visible without clutter.",
+  },
+] as const;
