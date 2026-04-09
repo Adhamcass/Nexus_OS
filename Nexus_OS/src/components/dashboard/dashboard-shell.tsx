@@ -12,10 +12,12 @@ type DashboardShellProps = {
 export function DashboardShell({ children }: DashboardShellProps) {
   const mobileMenuTrigger = (
     <Sheet>
-      <SheetTrigger asChild>
-        <Button variant="outline" size="icon" className="border-white/15 bg-slate-900/70 lg:hidden">
-          <Menu className="h-4 w-4" />
-        </Button>
+      <SheetTrigger
+        render={
+          <Button variant="outline" size="icon" className="border-white/15 bg-slate-900/70 lg:hidden" />
+        }
+      >
+        <Menu className="h-4 w-4" />
       </SheetTrigger>
       <SheetContent side="left" className="w-72 border-white/10 bg-slate-950 p-6">
         <AppSidebar />

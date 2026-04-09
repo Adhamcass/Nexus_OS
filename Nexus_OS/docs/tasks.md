@@ -2,9 +2,9 @@
 
 ## Setup
 
-- [x] Organize `homebase` as the main V1 app
-- [ ] Add Supabase project values to `.env.local`
-- [ ] Decide first real data source: mock data or Supabase
+- [x] Organize the canonical V1 app inside `Nexus_OS`
+- [x] Add a local `.env.local` scaffold from the example file
+- [x] Decide first real data source: mock data first, Supabase later
 
 ## V1 Build Order
 
@@ -21,3 +21,9 @@
 - [ ] Workout tracker
 - [ ] Meal tracker
 - [ ] Anki tracker
+
+## Initialization Notes
+
+- V1 design and implementation should use mock data first
+- Supabase keys can be filled in later without blocking dashboard design
+- Google credentials stay optional until calendar or email integrations actually begin
