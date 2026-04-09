@@ -1,6 +1,7 @@
 import { ArrowRight, CalendarClock, Mail, Sparkles, Target, Trophy } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { DashboardMissions } from "@/components/dashboard/dashboard-missions";
+import { DashboardSchedule } from "@/components/dashboard/dashboard-schedule";
 import { DashboardSection } from "@/components/dashboard/dashboard-section";
 import {
   dashboardSections,
@@ -81,30 +82,7 @@ export function DashboardPage() {
 
         <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-1">
           <DashboardMissions />
-
-          {dashboardSections.slice(1, 2).map((section) => {
-            const Icon = sectionIcons[section.title];
-
-            return (
-              <DashboardSection
-                key={section.title}
-                title={section.title}
-                eyebrow={section.eyebrow}
-                description={section.description}
-                className="h-full"
-              >
-                <div className="flex h-full flex-col justify-between gap-5">
-                  <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl border border-white/10 bg-white/[0.04] text-teal-200">
-                    <Icon className="h-5 w-5" />
-                  </div>
-                  <div className="space-y-4">
-                    <p className="text-base font-medium text-white">{section.placeholderTitle}</p>
-                    <p className="text-sm leading-6 text-slate-400">{section.placeholderDescription}</p>
-                  </div>
-                </div>
-              </DashboardSection>
-            );
-          })}
+          <DashboardSchedule />
         </div>
       </div>
 

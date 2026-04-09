@@ -76,6 +76,43 @@ export const todayMissions = [
   },
 ] as const;
 
+export const scheduleOverview = {
+  nextAnchor: "10:30 placement prep",
+  title: "The day is structured around two hard anchors and one recovery window.",
+  description:
+    "Use the snapshot to protect the deep work block, prepare for placement, and spot the one flexible window left for admin cleanup.",
+};
+
+export const scheduleSnapshot = [
+  {
+    id: "renal-sprint",
+    kind: "Focus Block",
+    time: "08:30 - 10:00",
+    title: "Renal review sprint",
+    description: "Deep work block reserved for question-bank review and annotated mistakes.",
+    state: "In progress",
+    location: "Library quiet floor",
+  },
+  {
+    id: "placement-prep",
+    kind: "Prep Window",
+    time: "10:10 - 10:30",
+    title: "Placement prep and notes reset",
+    description: "Tight transition window to gather notes, check essentials, and reset context.",
+    state: "Next",
+    location: "Study desk",
+  },
+  {
+    id: "clinical-placement",
+    kind: "Fixed Anchor",
+    time: "11:00 - 13:00",
+    title: "Clinical placement session",
+    description: "Protected academic commitment with low scheduling flexibility.",
+    state: "Locked",
+    location: "Teaching hospital ward",
+  },
+] as const;
+
 export const dashboardSections = [
   {
     title: "Missions",
