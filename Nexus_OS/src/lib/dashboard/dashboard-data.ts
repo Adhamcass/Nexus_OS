@@ -113,6 +113,46 @@ export const scheduleSnapshot = [
   },
 ] as const;
 
+export const updatesSummary = {
+  needsAttention: "2 messages",
+  prioritySender: "Course admin",
+  clearanceWindow: "12:30 - 12:50",
+  goal: "Leave no deadline unanswered today",
+};
+
+export const importantUpdates = [
+  {
+    id: "course-admin",
+    title: "Deadline clarification needed for placement paperwork",
+    source: "Year 4 course admin",
+    preview:
+      "A form deadline looks ambiguous. This likely needs a short reply today so it does not become tomorrow's blocker.",
+    receivedAt: "Received 07:42",
+    urgency: "High",
+    action: "Reply before lunch",
+  },
+  {
+    id: "research-supervisor",
+    title: "Supervisor note on abstract revisions",
+    source: "Research supervisor",
+    preview:
+      "Feedback arrived with two revision requests. Not urgent for this hour, but worth scheduling into the next flexible study block.",
+    receivedAt: "Received yesterday",
+    urgency: "Medium",
+    action: "Queue for afternoon edit pass",
+  },
+  {
+    id: "student-services",
+    title: "Updated room for tomorrow's teaching session",
+    source: "Student services",
+    preview:
+      "Logistics update only. Useful to note now so tomorrow starts smoothly, but it does not need a reply.",
+    receivedAt: "Received 06:58",
+    urgency: "Low",
+    action: "Mark as noted",
+  },
+] as const;
+
 export const dashboardSections = [
   {
     title: "Missions",

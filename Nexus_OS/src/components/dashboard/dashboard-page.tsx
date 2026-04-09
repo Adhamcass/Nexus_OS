@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { DashboardMissions } from "@/components/dashboard/dashboard-missions";
 import { DashboardSchedule } from "@/components/dashboard/dashboard-schedule";
 import { DashboardSection } from "@/components/dashboard/dashboard-section";
+import { DashboardUpdates } from "@/components/dashboard/dashboard-updates";
 import {
   dashboardSections,
   prioritySignals,
@@ -87,7 +88,9 @@ export function DashboardPage() {
       </div>
 
       <div className="grid gap-4 lg:grid-cols-2">
-        {dashboardSections.slice(2).map((section) => {
+        <DashboardUpdates />
+
+        {dashboardSections.slice(3).map((section) => {
           const Icon = sectionIcons[section.title];
 
           return (
