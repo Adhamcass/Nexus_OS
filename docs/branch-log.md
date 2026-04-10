@@ -10,6 +10,6 @@ Track the branches we use so the implementation path stays easy to follow.
 | `feature/dashboard-missions` | Add the today missions widget and supporting mock data | Active |
 | `feature/dashboard-schedule` | Add the schedule snapshot widget and supporting mock data | Active |
 | `feature/dashboard-updates` | Add the important updates widget and supporting mock data | Active |
-| `feature/dashboard-progress-xp` | Add the XP and weekly progress widget | Planned |
+| `feature/dashboard-progress-xp` | Add the XP and weekly progress widget | Active |
 | `fix/dashboard-responsive-overflow` | Reserve a focused branch for responsive layout regressions | Planned |
 | `fix/dashboard-data-shape-cleanup` | Reserve a focused branch for data contract corrections | Planned |

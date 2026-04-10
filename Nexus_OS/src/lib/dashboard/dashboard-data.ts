@@ -153,6 +153,37 @@ export const importantUpdates = [
   },
 ] as const;
 
+export const progressSummary = {
+  level: "Level 04",
+  headline: "Momentum is steady enough to level up this week if today's anchors stay protected.",
+  support:
+    "Keep the exam prep block, clear the admin blocker, and the weekly gain stays on track without adding more volume.",
+  currentXp: 380,
+  nextLevelXp: 500,
+  remainingXp: 120,
+  weeklyGain: "+92 XP this week",
+  streak: "5 focused days",
+  focusRating: "8.4 / 10",
+};
+
+export const weeklyMomentum = [
+  {
+    label: "Study consistency",
+    note: "Deep work completed on 5 of the last 6 days",
+    value: "Strong",
+  },
+  {
+    label: "Admin discipline",
+    note: "Small blockers still need faster same-day responses",
+    value: "Improving",
+  },
+  {
+    label: "Placement preparation",
+    note: "Preparation windows are holding without spilling into core study time",
+    value: "Stable",
+  },
+] as const;
+
 export const dashboardSections = [
   {
     title: "Missions",

@@ -1,21 +1,11 @@
-import { ArrowRight, CalendarClock, Mail, Sparkles, Target, Trophy } from "lucide-react";
+import { ArrowRight, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { DashboardMissions } from "@/components/dashboard/dashboard-missions";
+import { DashboardProgress } from "@/components/dashboard/dashboard-progress";
 import { DashboardSchedule } from "@/components/dashboard/dashboard-schedule";
-import { DashboardSection } from "@/components/dashboard/dashboard-section";
 import { DashboardUpdates } from "@/components/dashboard/dashboard-updates";
-import {
-  dashboardSections,
-  prioritySignals,
-  whatMattersNow,
-} from "@/lib/dashboard/dashboard-data";
-
-const sectionIcons = {
-  Missions: Target,
-  Schedule: CalendarClock,
-  "Important Updates": Mail,
-  "XP / Progress": Trophy,
-} as const;
+import { DashboardSection } from "@/components/dashboard/dashboard-section";
+import { prioritySignals, whatMattersNow } from "@/lib/dashboard/dashboard-data";
 
 export function DashboardPage() {
   return (
@@ -89,29 +79,7 @@ export function DashboardPage() {
 
       <div className="grid gap-4 lg:grid-cols-2">
         <DashboardUpdates />
-
-        {dashboardSections.slice(3).map((section) => {
-          const Icon = sectionIcons[section.title];
-
-          return (
-            <DashboardSection
-              key={section.title}
-              title={section.title}
-              eyebrow={section.eyebrow}
-              description={section.description}
-            >
-              <div className="flex items-start gap-4 rounded-[24px] border border-white/10 bg-white/[0.03] p-5">
-                <div className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-slate-950/70 text-sky-200">
-                  <Icon className="h-5 w-5" />
-                </div>
-                <div className="space-y-2">
-                  <p className="text-base font-medium text-white">{section.placeholderTitle}</p>
-                  <p className="text-sm leading-6 text-slate-400">{section.placeholderDescription}</p>
-                </div>
-              </div>
-            </DashboardSection>
-          );
-        })}
+        <DashboardProgress />
       </div>
     </section>
   );
