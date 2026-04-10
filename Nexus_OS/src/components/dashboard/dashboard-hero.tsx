@@ -1,7 +1,7 @@
 import { ArrowRight, Orbit, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { heroMetrics, heroOverview } from "@/lib/dashboard/hero-data";
+import { heroMetrics, heroOverview } from "@/lib/dashboard/dashboard-data";
 
 export function DashboardHero() {
   return (

@@ -1,5 +1,5 @@
 import { Compass, LayoutDashboard, Mail, Sparkles, Target, Trophy } from "lucide-react";
-import { shellNavigation } from "@/lib/dashboard/hero-data";
+import { shellNavigation } from "@/lib/dashboard/dashboard-data";
 
 const navIcons = [LayoutDashboard, Compass, Target, Mail, Trophy];
 
