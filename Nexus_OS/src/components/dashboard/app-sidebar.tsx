@@ -1,9 +1,15 @@
-import { Compass, LayoutDashboard, Mail, Sparkles, Target, Trophy } from "lucide-react";
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Inbox, LayoutDashboard, Mail, Sparkles, Target, Trophy } from "lucide-react";
 import { shellNavigation } from "@/lib/dashboard/dashboard-data";
 
-const navIcons = [LayoutDashboard, Compass, Target, Mail, Trophy];
+const navIcons = [LayoutDashboard, Inbox, Target, Mail, Trophy];
 
 export function AppSidebar() {
+  const pathname = usePathname();
+
   return (
     <div className="flex h-full flex-col justify-between">
       <div className="space-y-8">
@@ -23,19 +29,21 @@ export function AppSidebar() {
         <nav className="space-y-2">
           {shellNavigation.map((item, index) => {
             const Icon = navIcons[index];
+            const active = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
 
             return (
-              <div
-                key={item}
+              <Link
+                key={item.label}
+                href={item.href}
                 className={`flex items-center gap-3 rounded-2xl border px-4 py-3 text-sm transition ${
-                  index === 0
+                  active
                     ? "border-teal-300/25 bg-teal-400/10 text-teal-50 shadow-[0_0_24px_rgba(45,212,191,0.08)]"
-                    : "border-white/8 bg-white/[0.03] text-slate-300"
+                    : "border-white/8 bg-white/[0.03] text-slate-300 hover:border-white/15 hover:bg-white/[0.05]"
                 }`}
               >
                 <Icon className="h-4 w-4" />
-                <span>{item}</span>
-              </div>
+                <span>{item.label}</span>
+              </Link>
             );
           })}
         </nav>

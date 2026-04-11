@@ -1,18 +1,10 @@
+import { getCaptureWorkspace } from "@/lib/ingestion/pipeline";
+import type { Quest } from "@/lib/quests/types";
+
 export type HeroMetric = {
   label: string;
   value: string;
   note: string;
-};
-
-export type Quest = {
-  id: string;
-  title: string;
-  description: string;
-  durationMinutes: number;
-  dueAt: string;
-  xpReward: number;
-  track: string;
-  tasks: string[];
 };
 
 export type ScheduleItem = {
@@ -69,14 +61,29 @@ export const heroOverview = {
 };
 
 export const shellNavigation = [
-  "Dashboard",
-  "Calendar",
-  "Missions",
-  "Updates",
-  "Progress",
-];
+  {
+    label: "Dashboard",
+    href: "/",
+  },
+  {
+    label: "Capture Inbox",
+    href: "/capture",
+  },
+  {
+    label: "Calendar",
+    href: "/",
+  },
+  {
+    label: "Updates",
+    href: "/capture",
+  },
+  {
+    label: "Progress",
+    href: "/",
+  },
+] as const;
 
-export const questInbox: Quest[] = [
+export const baseQuestInbox: Quest[] = [
   {
     id: "renal-flashcards",
     title: "Renal rapid review",
@@ -123,6 +130,25 @@ export const questInbox: Quest[] = [
     ],
   },
 ];
+
+const captureWorkspace = getCaptureWorkspace();
+
+const generatedQuestInbox: Quest[] = captureWorkspace.drafts
+  .filter((draft) => draft.reviewDisposition === "pending" || draft.reviewDisposition === "approved")
+  .map((draft) => ({
+    id: `quest-${draft.id}`,
+    title: draft.title,
+    description: draft.description,
+    durationMinutes: draft.durationMinutes,
+    dueAt: draft.dueAt,
+    xpReward: draft.xpReward,
+    track: draft.track,
+    tasks: draft.tasks,
+    sourceLabel: `${draft.sourceKind} - ${draft.sourceLabel}`,
+    origin: "capture",
+  }));
+
+export const questInbox: Quest[] = [...generatedQuestInbox, ...baseQuestInbox];
 
 export const characterProgress: CharacterProgress = {
   totalXp: 0,
